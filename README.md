@@ -1,1 +1,1 @@
-# aws-genai-bootcamp
+Coursework archive for 2024 AWS GenAI Bootcamp
